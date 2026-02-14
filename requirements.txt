@@ -1,0 +1,14 @@
+ipykernel
+dotenv
+langchain
+langgraph
+"langchain[google-genai]"
+streamlit
+langgraph-checkpoint-sqlite
+langchain-community 
+pypdf
+langchain-text-splitters
+langchain-huggingface 
+sentence_transformers
+faiss-cpu
+ddgs
